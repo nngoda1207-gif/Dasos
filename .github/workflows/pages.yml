@@ -28,10 +28,6 @@ jobs:
           mkdir -p site
           unzip -o "dasos-site (1).zip" -d site
           test -f site/index.html
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
-        with:
-          enablement: true
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
