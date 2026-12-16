@@ -1,3 +1,4 @@
+# Deploy the extracted ZIP as the actual DASOS catalog (not the repository README).
 name: Publish DASOS Catalog
 
 on:
