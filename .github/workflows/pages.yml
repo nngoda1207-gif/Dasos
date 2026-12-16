@@ -3,9 +3,6 @@ name: Publish DASOS Catalog
 on:
   push:
     branches: [main]
-    paths:
-      - "dasos-site (1).zip"
-      - ".github/workflows/pages.yml"
   workflow_dispatch:
 
 permissions:
